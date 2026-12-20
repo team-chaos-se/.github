@@ -1,4 +1,4 @@
-# Chaos Labs
+# Team Chaos
 
 Hackathon builds, side projects and open source from Team Chaos, a group that
 met at Chas Academy in Stockholm.
