@@ -3,8 +3,6 @@
 Hackathon builds, side projects and open source from Team Chaos, a group that
 met at Chas Academy in Stockholm.
 
-**Website:** [chaos-labs-se.github.io](https://chaos-labs-se.github.io)
-
 ## Projects
 
 | When | Project | What it is |
@@ -18,4 +16,3 @@ met at Chas Academy in Stockholm.
 
 Every member writes their own page on the website. Members add themselves with
 a pull request to
-[chaos-labs-se.github.io](https://github.com/chaos-labs-se/chaos-labs-se.github.io).
